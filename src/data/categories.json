@@ -1,0 +1,48 @@
+{
+  "categories": [
+    {
+      "name": "Programming",
+      "description": "Web frameworks, backend APIs, data science, and mobile engineering",
+      "icon": "Code2",
+      "color": "#4f46e5",
+      "bg": "#eef2ff"
+    },
+    {
+      "name": "Design",
+      "description": "UI/UX systems, prototyping, branding, and motion graphics",
+      "icon": "Palette",
+      "color": "#7c3aed",
+      "bg": "#f5f3ff"
+    },
+    {
+      "name": "Marketing",
+      "description": "Growth loops, SEO, storytelling, and performance campaigns",
+      "icon": "TrendingUp",
+      "color": "#0284c7",
+      "bg": "#e0f2fe"
+    },
+    {
+      "name": "Business",
+      "description": "Product strategy, financial modeling, and operations",
+      "icon": "Briefcase",
+      "color": "#059669",
+      "bg": "#ecfdf5"
+    },
+    {
+      "name": "Communication",
+      "description": "Public speaking, technical writing, and executive presence",
+      "icon": "MessageSquare",
+      "color": "#d97706",
+      "bg": "#fffbeb"
+    },
+    {
+      "name": "Languages",
+      "description": "Conversational fluency, business vocabulary, and cultural nuance",
+      "icon": "Languages",
+      "color": "#e11d48",
+      "bg": "#fff1f2"
+    }
+  ],
+  "experienceLevels": ["Beginner", "Intermediate", "Advanced"],
+  "skillTypes": ["Offering", "Learning"]
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "user-1",
+    "name": "Aarav Mehta",
+    "email": "aarav@skillswap.demo",
+    "password": "password123",
+    "headline": "Frontend Engineer & React Mentor",
+    "location": "Bengaluru, India",
+    "experienceLevel": "Advanced",
+    "bio": "Building accessible React applications by day and sketching product flows by night. Excited to mentor on modern React patterns in exchange for hands-on UI/UX critiques and public speaking practice.",
+    "avatarBg": "#eef2ff",
+    "avatarColor": "#4338ca",
+    "avatarUrl": "",
+    "joinedAt": "2026-01-12T09:00:00Z",
+    "skills": [
+      {
+        "id": "sk-101",
+        "name": "React",
+        "category": "Programming",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Component architecture, hooks, Context API, and state patterns."
+      },
+      {
+        "id": "sk-102",
+        "name": "JavaScript ES6+",
+        "category": "Programming",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Async workflows, modular JS, and DOM performance."
+      },
+      {
+        "id": "sk-103",
+        "name": "UI/UX Design",
+        "category": "Design",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Design systems, visual hierarchy, and usability heuristics."
+      },
+      {
+        "id": "sk-104",
+        "name": "Public Speaking",
+        "category": "Communication",
+        "type": "Learning",
+        "level": "Intermediate",
+        "description": "Structuring crisp lightning talks and product demos."
+      }
+    ]
+  },
+  {
+    "id": "user-2",
+    "name": "Maya Lin",
+    "email": "maya@skillswap.demo",
+    "password": "password123",
+    "headline": "Senior Product Designer",
+    "location": "San Francisco, USA",
+    "experienceLevel": "Advanced",
+    "bio": "Product designer focused on B2B SaaS workflows and component libraries. Happy to review Figma files and run UX critique swaps with engineers teaching React.",
+    "avatarBg": "#f5f3ff",
+    "avatarColor": "#6d28d9",
+    "avatarUrl": "",
+    "joinedAt": "2026-01-18T14:30:00Z",
+    "skills": [
+      {
+        "id": "sk-201",
+        "name": "UI/UX Design",
+        "category": "Design",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "User flows, design critiques, and responsive SaaS interfaces."
+      },
+      {
+        "id": "sk-202",
+        "name": "Figma Prototyping",
+        "category": "Design",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Auto-layout, variables, tokens, and interactive prototypes."
+      },
+      {
+        "id": "sk-203",
+        "name": "React",
+        "category": "Programming",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Translating Figma components into clean React JSX."
+      },
+      {
+        "id": "sk-204",
+        "name": "Product Strategy",
+        "category": "Business",
+        "type": "Learning",
+        "level": "Intermediate",
+        "description": "Roadmapping, prioritization, and outcome metrics."
+      }
+    ]
+  },
+  {
+    "id": "user-3",
+    "name": "Lucas Rivera",
+    "email": "lucas@skillswap.demo",
+    "password": "password123",
+    "headline": "Growth Marketer & Bilingual Coach",
+    "location": "Madrid, Spain",
+    "experienceLevel": "Advanced",
+    "bio": "Helped three bootstrapped startups scale organic acquisition. Always up for exchanging SEO audits or Spanish conversation sessions for Python analytics guidance.",
+    "avatarBg": "#e0f2fe",
+    "avatarColor": "#0369a1",
+    "avatarUrl": "",
+    "joinedAt": "2026-02-03T11:15:00Z",
+    "skills": [
+      {
+        "id": "sk-301",
+        "name": "Growth Marketing",
+        "category": "Marketing",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Acquisition funnels, onboarding experiments, and retention."
+      },
+      {
+        "id": "sk-302",
+        "name": "Spanish",
+        "category": "Languages",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Native conversational fluency and workplace Spanish."
+      },
+      {
+        "id": "sk-303",
+        "name": "SEO & Content",
+        "category": "Marketing",
+        "type": "Offering",
+        "level": "Intermediate",
+        "description": "Topic clusters, search intent, and editorial calendars."
+      },
+      {
+        "id": "sk-304",
+        "name": "Python Data Analysis",
+        "category": "Programming",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Pandas basics for analyzing campaign cohorts."
+      }
+    ]
+  },
+  {
+    "id": "user-4",
+    "name": "Priya Nair",
+    "email": "priya@skillswap.demo",
+    "password": "password123",
+    "headline": "Strategy & Finance Lead",
+    "location": "Singapore",
+    "experienceLevel": "Advanced",
+    "bio": "Startup operator specializing in unit economics and GTM planning. Looking to build visual brand literacy and practice conversational Japanese.",
+    "avatarBg": "#ecfdf5",
+    "avatarColor": "#047857",
+    "avatarUrl": "",
+    "joinedAt": "2026-02-14T08:45:00Z",
+    "skills": [
+      {
+        "id": "sk-401",
+        "name": "Financial Modeling",
+        "category": "Business",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "SaaS unit economics, cash runway, and scenario modeling."
+      },
+      {
+        "id": "sk-402",
+        "name": "Product Strategy",
+        "category": "Business",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Positioning, pricing tiers, and market validation."
+      },
+      {
+        "id": "sk-403",
+        "name": "Brand Identity",
+        "category": "Design",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Typography pairing and cohesive visual storytelling."
+      },
+      {
+        "id": "sk-404",
+        "name": "Japanese",
+        "category": "Languages",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Everyday conversational phrases and polite business greetings."
+      }
+    ]
+  },
+  {
+    "id": "user-5",
+    "name": "Noah Kim",
+    "email": "noah@skillswap.demo",
+    "password": "password123",
+    "headline": "Developer Advocate & Speaker",
+    "location": "Toronto, Canada",
+    "experienceLevel": "Intermediate",
+    "bio": "I coach founders and engineers on conference talks, storytelling, and crisp docs. Currently diving deeper into Node.js services and launch marketing.",
+    "avatarBg": "#fffbeb",
+    "avatarColor": "#b45309",
+    "avatarUrl": "",
+    "joinedAt": "2026-02-27T16:20:00Z",
+    "skills": [
+      {
+        "id": "sk-501",
+        "name": "Public Speaking",
+        "category": "Communication",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Talk outlines, vocal pacing, slide clarity, and Q&A prep."
+      },
+      {
+        "id": "sk-502",
+        "name": "Technical Writing",
+        "category": "Communication",
+        "type": "Offering",
+        "level": "Intermediate",
+        "description": "Developer guides, RFCs, and clear product release notes."
+      },
+      {
+        "id": "sk-503",
+        "name": "JavaScript ES6+",
+        "category": "Programming",
+        "type": "Learning",
+        "level": "Intermediate",
+        "description": "Modern async patterns and clean module structure."
+      },
+      {
+        "id": "sk-504",
+        "name": "Growth Marketing",
+        "category": "Marketing",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Community-led growth and developer launch playbooks."
+      }
+    ]
+  },
+  {
+    "id": "user-6",
+    "name": "Sofia Rossi",
+    "email": "sofia@skillswap.demo",
+    "password": "password123",
+    "headline": "Brand Designer & Art Director",
+    "location": "Milan, Italy",
+    "experienceLevel": "Advanced",
+    "bio": "Crafting expressive identities for independent studios. Trade me Italian language practice or brand direction for content SEO and frontend fundamentals.",
+    "avatarBg": "#fff1f2",
+    "avatarColor": "#be123c",
+    "avatarUrl": "",
+    "joinedAt": "2026-03-08T10:10:00Z",
+    "skills": [
+      {
+        "id": "sk-601",
+        "name": "Brand Identity",
+        "category": "Design",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Visual systems, color palettes, art direction, and logo craft."
+      },
+      {
+        "id": "sk-602",
+        "name": "Italian",
+        "category": "Languages",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Native fluency, pronunciation, and cultural expressions."
+      },
+      {
+        "id": "sk-603",
+        "name": "SEO & Content",
+        "category": "Marketing",
+        "type": "Learning",
+        "level": "Intermediate",
+        "description": "Writing case studies that rank and convert naturally."
+      },
+      {
+        "id": "sk-604",
+        "name": "JavaScript ES6+",
+        "category": "Programming",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Adding subtle interactive polish to portfolio websites."
+      }
+    ]
+  },
+  {
+    "id": "user-7",
+    "name": "Daniel Okafor",
+    "email": "daniel@skillswap.demo",
+    "password": "password123",
+    "headline": "Data Scientist & Analytics Mentor",
+    "location": "London, UK",
+    "experienceLevel": "Advanced",
+    "bio": "Turning messy datasets into practical product decisions. Love teaching Python and SQL while picking up financial modeling and UX design fundamentals.",
+    "avatarBg": "#eef2ff",
+    "avatarColor": "#3730a3",
+    "avatarUrl": "",
+    "joinedAt": "2026-03-22T13:40:00Z",
+    "skills": [
+      {
+        "id": "sk-701",
+        "name": "Python Data Analysis",
+        "category": "Programming",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Pandas, exploratory analysis, and clean metric notebooks."
+      },
+      {
+        "id": "sk-702",
+        "name": "SQL & Analytics",
+        "category": "Programming",
+        "type": "Offering",
+        "level": "Intermediate",
+        "description": "Window functions, cohort queries, and KPI dashboards."
+      },
+      {
+        "id": "sk-703",
+        "name": "Financial Modeling",
+        "category": "Business",
+        "type": "Learning",
+        "level": "Intermediate",
+        "description": "Connecting product telemetry to revenue forecasts."
+      },
+      {
+        "id": "sk-704",
+        "name": "UI/UX Design",
+        "category": "Design",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Designing clear data-heavy interfaces and charts."
+      }
+    ]
+  },
+  {
+    "id": "user-8",
+    "name": "Hannah Brooks",
+    "email": "hannah@skillswap.demo",
+    "password": "password123",
+    "headline": "Communications Strategist",
+    "location": "Paris, France",
+    "experienceLevel": "Intermediate",
+    "bio": "Helping remote teams communicate clearly across cultures. Offering French coaching and negotiation workshops in return for Figma and business dev skills.",
+    "avatarBg": "#f0fdf4",
+    "avatarColor": "#15803d",
+    "avatarUrl": "",
+    "joinedAt": "2026-04-04T09:50:00Z",
+    "skills": [
+      {
+        "id": "sk-801",
+        "name": "French",
+        "category": "Languages",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Conversational coaching, accent clarity, and business etiquette."
+      },
+      {
+        "id": "sk-802",
+        "name": "Cross-Cultural Negotiation",
+        "category": "Communication",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Stakeholder alignment, active listening, and conflict resolution."
+      },
+      {
+        "id": "sk-803",
+        "name": "Figma Prototyping",
+        "category": "Design",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Building clickable mockups for workshop concepts."
+      },
+      {
+        "id": "sk-804",
+        "name": "Business Development",
+        "category": "Business",
+        "type": "Learning",
+        "level": "Intermediate",
+        "description": "Structuring win-win partnerships and discovery calls."
+      }
+    ]
+  },
+  {
+    "id": "user-9",
+    "name": "Kenji Sato",
+    "email": "kenji@skillswap.demo",
+    "password": "password123",
+    "headline": "Motion Designer & Language Tutor",
+    "location": "Tokyo, Japan",
+    "experienceLevel": "Intermediate",
+    "bio": "Creating interactive micro-animations for web products. Keen to swap Japanese tutoring and motion feedback for React state management and tech writing.",
+    "avatarBg": "#faf5ff",
+    "avatarColor": "#7e22ce",
+    "avatarUrl": "",
+    "joinedAt": "2026-04-19T12:00:00Z",
+    "skills": [
+      {
+        "id": "sk-901",
+        "name": "Japanese",
+        "category": "Languages",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "JLPT prep, natural phrasing, and workplace conversation."
+      },
+      {
+        "id": "sk-902",
+        "name": "Motion Design",
+        "category": "Design",
+        "type": "Offering",
+        "level": "Intermediate",
+        "description": "Micro-interactions, easing curves, and UI animation timing."
+      },
+      {
+        "id": "sk-903",
+        "name": "React",
+        "category": "Programming",
+        "type": "Learning",
+        "level": "Intermediate",
+        "description": "Building animated, reusable UI components in React."
+      },
+      {
+        "id": "sk-904",
+        "name": "Technical Writing",
+        "category": "Communication",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Writing concise motion guidelines for engineering teams."
+      }
+    ]
+  },
+  {
+    "id": "user-10",
+    "name": "Elena Volkov",
+    "email": "elena@skillswap.demo",
+    "password": "password123",
+    "headline": "Partnerships & B2B Copywriter",
+    "location": "Berlin, Germany",
+    "experienceLevel": "Beginner",
+    "bio": "Early-stage partnerships lead sharpening technical literacy. Happy to help with outbound messaging and B2B copy in exchange for Spanish or Python basics.",
+    "avatarBg": "#eff6ff",
+    "avatarColor": "#1d4ed8",
+    "avatarUrl": "",
+    "joinedAt": "2026-05-02T15:30:00Z",
+    "skills": [
+      {
+        "id": "sk-1001",
+        "name": "Business Development",
+        "category": "Business",
+        "type": "Offering",
+        "level": "Advanced",
+        "description": "Partner outreach, pipeline playbooks, and deal structuring."
+      },
+      {
+        "id": "sk-1002",
+        "name": "B2B Copywriting",
+        "category": "Marketing",
+        "type": "Offering",
+        "level": "Intermediate",
+        "description": "Landing page value props, positioning, and email sequences."
+      },
+      {
+        "id": "sk-1003",
+        "name": "Spanish",
+        "category": "Languages",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Travel and conversational Spanish from scratch."
+      },
+      {
+        "id": "sk-1004",
+        "name": "Python Data Analysis",
+        "category": "Programming",
+        "type": "Learning",
+        "level": "Beginner",
+        "description": "Automating weekly spreadsheet reporting."
+      }
+    ]
+  }
+]
